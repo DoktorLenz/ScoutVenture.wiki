@@ -9,4 +9,5 @@
 [[9. Architecture Decisions]] <br>
 [[10. Quality Requirements]] <br>
 [[11. Risks and Technical Debts]] <br>
-[[12. Glossary]] <br>
+[[12. Testmanagement]] <br>
+[[13. Glossary]] <br>
