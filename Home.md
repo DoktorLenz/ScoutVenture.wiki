@@ -1,5 +1,5 @@
 Documentation of the project using the arc42 template. <br>
-[[1. Introduction & Goals]] <br>
+[[1. Introduction and Goals]] <br>
 [[2. Architecture Constraints]] <br>
 [[3. System Scope and Context]] <br>
 [[4. Solution Strategy]] <br>
