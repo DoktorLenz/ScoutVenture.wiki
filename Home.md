@@ -1,1 +1,1 @@
-Welcome to the anmelde-tool wiki!
+Documentation of the project using the arc42 template.
